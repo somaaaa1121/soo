@@ -6,4 +6,4 @@ num2 =10
 total_sum = num1 + 
 
 # Display the result
-print(f"The sum is: {total_suum}")
+(f"The sum is: {total_suum}")
